@@ -1,6 +1,5 @@
-# NLW Pocket - Iniciantes
-
-Projeto de exemplo com HTML, CSS e JavaScript — conteúdo do evento NLW Pocket.
+# NLW Pocket - Iniciantes / NLW-Promprts-Rocketseat
+Projeto de exemplo com HTML, CSS e JavaScript — material do evento NLW Pocket / Promprts Rocketseat.
 
 Estrutura:
 
@@ -14,3 +13,5 @@ Como usar:
 1. Abrir `index.html` no navegador.
 
 Contribuições são bem-vindas.
+
+NLW Promprts Rocketseat
